@@ -10,7 +10,7 @@ namespace CineNova.DataAccessLayer.Context
     {
         protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
         {
-            optionsBuilder.UseSqlServer(@"Server=DESKTOP-9K7V6F0\SQLEXPRESS;Database=CineNovaDb;Trusted_Connection=True;");
+            optionsBuilder.UseSqlServer(@"Server=localhost;Database=CineNovaDb;Trusted_Connection=True;TrustServerCertificate=True;");
         }
 
         public DbSet<Category> Categories { get; set; }
